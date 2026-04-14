@@ -20,4 +20,4 @@ dependencyResolutionManagement {
 }
 
 rootProject.name = "TravelApp"
-include(":app")
+include(":BookStore")
